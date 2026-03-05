@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/OceanViewReservationSystem.iml" filepath="$PROJECT_DIR$/.idea/OceanViewReservationSystem.iml" />
+      <module fileurl="file://$PROJECT_DIR$/OceanViewResortReservationSystem/OceanViewResortReservationSystem.iml" filepath="$PROJECT_DIR$/OceanViewResortReservationSystem/OceanViewResortReservationSystem.iml" />
+      <module fileurl="file://$PROJECT_DIR$/OceanViewResortServer/OceanViewResortServer.iml" filepath="$PROJECT_DIR$/OceanViewResortServer/OceanViewResortServer.iml" />
+    </modules>
+  </component>
+</project>
